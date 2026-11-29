@@ -167,6 +167,28 @@
   .road-progress { flex: 1; height: 4px; background: #23232f; border-radius: 2px; overflow: hidden; }
   .road-bar { height: 100%; width: 0; background: #d4af37; }
   @media (prefers-reduced-motion: reduce) { .road { height: auto; } .road-sticky { position: static; height: auto; } .road-track { flex-wrap: wrap; transform: none !important; } .road-track .proj { flex: 1 1 240px; } }
+
+  /* ---------- 3D MODEL (CSS 3D) ---------- */
+  .crane { perspective: 600px; }
+  .ring3d-base { width: 96px; height: 26px; margin-top: 4px; border-radius: 50%;
+    background: conic-gradient(from 0deg, #d4af37, #8a6d1b, #f5d76e, #8a6d1b, #d4af37);
+    box-shadow: 0 0 18px rgba(212,175,55,.45);
+    transform: rotateX(70deg); animation: spinBase 5s linear infinite; }
+  @keyframes spinBase { from { transform: rotateX(70deg) rotateZ(0); } to { transform: rotateX(70deg) rotateZ(360deg); } }
+  .stage3d { perspective: 1100px; height: 250px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .ring3d { position: relative; width: 230px; height: 168px; transform-style: preserve-3d; animation: spin3d 20s linear infinite; }
+  .stage3d:hover .ring3d, .stage3d:active .ring3d { animation-play-state: paused; }
+  @keyframes spin3d { from { transform: rotateY(0); } to { transform: rotateY(360deg); } }
+  .face3d { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+    background: linear-gradient(160deg, #181822, #101018); border: 1px solid #2a2a38; border-radius: 16px;
+    text-decoration: none; color: #f5f1e6; padding: 12px; text-align: center; backface-visibility: hidden;
+    box-shadow: 0 14px 34px rgba(0,0,0,.55);
+    transform: rotateY(calc(var(--i) * 72deg)) translateZ(300px); }
+  .face3d .thumb3d { font-size: 34px; line-height: 1; }
+  .face3d h3 { font-size: 14px; font-weight: 800; }
+  .face3d span { font-size: 11px; color: #d4af37; word-break: break-all; }
+  .hint3d { text-align: center; color: #8d8da0; font-size: 12px; letter-spacing: 1px; margin-top: 4px; }
+  @media (prefers-reduced-motion: reduce) { .ring3d-base { animation: none; } .ring3d { animation: none; transform: none; } .face3d { position: static; transform: none; margin: 6px 0; } .stage3d { height: auto; display: block; overflow: visible; } }
 </style>
 </head>
 <body>
@@ -203,6 +225,7 @@
       <div class="crane-cable" id="craneCable"></div>
       <div class="crane-hook"></div>
       <div class="crown">👑</div>
+      <div class="ring3d-base"></div>
     </div>
     <h1><span class="l1 gold">S</span><span class="l2 gold">A</span><span class="l3 gold">J</span><span class="l4 gold">E</span><span class="l5 gold">E</span><span class="l6 gold">L</span><br><span class="l7 gold">R</span><span class="l8 gold">A</span><span class="l9 gold">Z</span><span class="l10 gold">A</span></h1>
     <p class="tag">I BUILD WEBSITES<br><em>PEOPLE REMEMBER.</em></p>
@@ -247,6 +270,21 @@
     <div class="road-meta"><span class="road-num">PROJECT <span id="roadNum">01</span> / 05</span><div class="road-progress"><div class="road-bar" id="roadBar"></div></div></div>
   </div>
 </section>
+  <!-- 3D SHOWCASE -->
+  <section class="reveal" id="showcase3d">
+    <h2>3D <em>SHOWCASE</em></h2>
+    <p class="sub">Meri projects — 3D mein ghoomti hui. Card pe tap karke kholo.</p>
+    <div class="stage3d">
+      <div class="ring3d" id="ring3d">
+      <a class="face3d" style="--i:0" href="https://sajeel-toolkit-ofc.vercel.app" target="_blank" rel="noopener"><div class="thumb3d">🧰</div><h3>Sajeel Mods Toolkit</h3><span>sajeel-toolkit-ofc.vercel.app</span></a>
+      <a class="face3d" style="--i:1" href="https://sajeel-unban-tool.vercel.app" target="_blank" rel="noopener"><div class="thumb3d">✓</div><h3>WhatsApp Unban Tool</h3><span>sajeel-unban-tool.vercel.app</span></a>
+      <a class="face3d" style="--i:2" href="https://sajeel-portfolio-builder.vercel.app" target="_blank" rel="noopener"><div class="thumb3d">◆</div><h3>Portfolio Builder</h3><span>sajeel-portfolio-builder.vercel.app</span></a>
+      <a class="face3d" style="--i:3" href="https://sajeel-voice-changer.vercel.app" target="_blank" rel="noopener"><div class="thumb3d">♪</div><h3>Voice Changer</h3><span>sajeel-voice-changer.vercel.app</span></a>
+      <a class="face3d" style="--i:4" href="https://portfolio-bilal-ahmed.vercel.app" target="_blank" rel="noopener"><div class="thumb3d">▣</div><h3>Client Portfolio — Bilal Ahmed</h3><span>portfolio-bilal-ahmed.vercel.app</span></a>
+      </div>
+    </div>
+    <p class="hint3d">↻ AUTO-ROTATE • TOUCH KARKE ROKO • CARD PE TAP KARKE KHOLO</p>
+  </section>
 
   <!-- STATS -->
   <section class="reveal" id="stats">
