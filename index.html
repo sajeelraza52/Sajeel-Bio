@@ -24,7 +24,6 @@
   @keyframes letterIn { from { opacity: 0; transform: translateY(50px); } to { opacity: 1; transform: translateY(0); } }
   @keyframes fadeUp { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
   @keyframes shimmer { from { background-position: 0% 50%; } to { background-position: 200% 50%; } }
-  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
   @keyframes pulseGold { 0%,100% { box-shadow: 0 0 0 0 rgba(230,48,48,.5); } 50% { box-shadow: 0 0 0 12px rgba(230,48,48,0); } }
   @keyframes floatCrown { 0%,100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-10px) rotate(3deg); } }
   @keyframes popIn { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: scale(1); } }
@@ -69,10 +68,6 @@
   .btn-wa { background: #25d366; color: #062b16; }
 
   /* ---------- MARQUEE ---------- */
-  .marquee { overflow: hidden; border-top: 1px solid #1e1e28; border-bottom: 1px solid #1e1e28; padding: 12px 0; white-space: nowrap; }
-  .marquee-track { display: inline-block; animation: marquee 20s linear infinite; }
-  .marquee-track span { font-weight: 900; font-size: 14px; letter-spacing: 2px; color: #8a8a9e; padding: 0 18px; }
-  .marquee-track span b { color: #e63030; }
 
   /* ---------- SECTIONS ---------- */
   section { padding: 40px 16px; }
@@ -153,11 +148,7 @@
   @keyframes emberFloat { 0% { transform: translateY(0); opacity: 0; } 10% { opacity: .8; } 90% { opacity: .6; } 100% { transform: translateY(-110px); opacity: 0; } }
   @media (prefers-reduced-motion: reduce) { .intro { transition: none; } .intro h1, .intro .intro-tag, .intro .intro-sub, .intro .intro-skip { animation: none; } .intro h1 span { animation: none; opacity: 1; } .ember { display: none; } }
 
-  /* ---------- SCROLL CINEMATIC (crane + road) ---------- */
-  .crane { position: relative; display: flex; flex-direction: column; align-items: center; }
-  .crane-jib { width: 130px; height: 6px; background: linear-gradient(90deg, #7f1d1d, #e63030, #7f1d1d); border-radius: 3px; }
-  .crane-cable { width: 3px; height: 70px; background: linear-gradient(#e63030, #7f1d1d); }
-  .crane-hook { width: 16px; height: 12px; border: 3px solid #e63030; border-top: 0; border-radius: 0 0 10px 10px; }
+  /* ---------- SCROLL CINEMATIC (road) ---------- */
   .road { height: 260vh; position: relative; padding: 0; }
   .road-sticky { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: flex; flex-direction: column; justify-content: center; padding: 0 16px; }
   .road-sticky h2 { font-size: 30px; font-weight: 900; line-height: 1.15; }
@@ -172,12 +163,6 @@
   @media (prefers-reduced-motion: reduce) { .road { height: auto; } .road-sticky { position: static; height: auto; } .road-track { flex-wrap: wrap; transform: none !important; } .road-track .proj { flex: 1 1 240px; } }
 
   /* ---------- 3D MODEL (CSS 3D) ---------- */
-  .crane { perspective: 600px; }
-  .ring3d-base { width: 96px; height: 26px; margin-top: 4px; border-radius: 50%;
-    background: conic-gradient(from 0deg, #e63030, #7f1d1d, #ff8a8a, #7f1d1d, #e63030);
-    box-shadow: 0 0 18px rgba(230,48,48,.45);
-    transform: rotateX(70deg); animation: spinBase 5s linear infinite; }
-  @keyframes spinBase { from { transform: rotateX(70deg) rotateZ(0); } to { transform: rotateX(70deg) rotateZ(360deg); } }
   .stage3d { perspective: 1100px; height: 250px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
   .ring3d { position: relative; width: 230px; height: 168px; transform-style: preserve-3d; animation: spin3d 20s linear infinite; }
   .stage3d:hover .ring3d, .stage3d:active .ring3d { animation-play-state: paused; }
@@ -191,7 +176,7 @@
   .face3d h3 { font-size: 14px; font-weight: 800; }
   .face3d span { font-size: 11px; color: #e63030; word-break: break-all; }
   .hint3d { text-align: center; color: #8d8da0; font-size: 12px; letter-spacing: 1px; margin-top: 4px; }
-  @media (prefers-reduced-motion: reduce) { .ring3d-base { animation: none; } .ring3d { animation: none; transform: none; } .face3d { position: static; transform: none; margin: 6px 0; } .stage3d { height: auto; display: block; overflow: visible; } }
+  @media (prefers-reduced-motion: reduce) { .ring3d { animation: none; transform: none; } .face3d { position: static; transform: none; margin: 6px 0; } .stage3d { height: auto; display: block; overflow: visible; } }
 </style>
 </head>
 <body>
@@ -223,13 +208,7 @@
 
   <!-- HERO -->
   <div class="hero">
-    <div class="crane" id="crane">
-      <div class="crane-jib"></div>
-      <div class="crane-cable" id="craneCable"></div>
-      <div class="crane-hook"></div>
-      <div class="crown">👑</div>
-      <div class="ring3d-base"></div>
-    </div>
+    <div class="crown">👑</div>
     <h1><span class="l1 gold">S</span><span class="l2 gold">A</span><span class="l3 gold">J</span><span class="l4 gold">E</span><span class="l5 gold">E</span><span class="l6 gold">L</span><br><span class="l7 gold">R</span><span class="l8 gold">A</span><span class="l9 gold">Z</span><span class="l10 gold">A</span></h1>
     <p class="tag">I BUILD WEBSITES<br><em>PEOPLE REMEMBER.</em></p>
     <p class="sub">YouTube thumbnails, business websites aur free tools — sab kuch ek hi jagah. Cinematic style, ads-free, 1 din mein tayyar.</p>
@@ -241,7 +220,6 @@
   </div>
 
   <!-- TOOLS MARQUEE -->
-  <div class="marquee"><div class="marquee-track"><span>HTML <b>✦</b> CSS <b>✦</b> JAVASCRIPT <b>✦</b> FIREBASE <b>✦</b> VERCEL <b>✦</b> GITHUB <b>✦</b> </span><span>HTML <b>✦</b> CSS <b>✦</b> JAVASCRIPT <b>✦</b> FIREBASE <b>✦</b> VERCEL <b>✦</b> GITHUB <b>✦</b> </span></div></div>
 
   <!-- SERVICES -->
   <section class="reveal" id="services">
@@ -429,14 +407,6 @@
       // popup blocked / test env: link is saved in __PORT.lastWaLink
     }
   }
-  // CRANE: scroll lifts the crown (cable shortens as you scroll past the hero).
-  var craneCable = document.getElementById('craneCable');
-  function craneScroll() {
-    var hero = document.querySelector('.hero');
-    if (!hero || !craneCable) return;
-    var p = Math.min(Math.max(window.scrollY / (hero.offsetHeight || 1), 0), 1);
-    craneCable.style.height = Math.max(70 - p * 62, 8) + 'px';
-  }
   // ROAD: vertical scroll drives the project track sideways (the page is the road).
   var roadSec = document.getElementById('projects');
   var roadTrack = document.getElementById('roadTrack');
@@ -452,11 +422,11 @@
     if (roadBar) roadBar.style.width = (p * 100) + '%';
     if (roadNum) roadNum.textContent = ('0' + (Math.min(Math.floor(p * 5) + 1, 5))).slice(-2);
   }
-  function scrollFx() { craneScroll(); roadScroll(); }
+  function scrollFx() { roadScroll(); }
   window.addEventListener('scroll', scrollFx, { passive: true });
   window.addEventListener('resize', scrollFx);
   scrollFx();
-  window.__PORT = { sendProject: sendProject, buildWaLink: buildWaLink, runCounters: runCounters, toggleMenu: toggleMenu, craneScroll: craneScroll, roadScroll: roadScroll };
+  window.__PORT = { sendProject: sendProject, buildWaLink: buildWaLink, runCounters: runCounters, toggleMenu: toggleMenu, roadScroll: roadScroll };
 </script>
 </body>
 </html>
