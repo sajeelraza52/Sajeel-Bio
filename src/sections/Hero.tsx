@@ -9,12 +9,13 @@ import { Spotlight } from '../components/motion-primitives/spotlight';
 import { SpinningText } from '../components/motion-primitives/spinning-text';
 import { GlowEffect } from '../components/motion-primitives/glow-effect';
 import { BorderTrail } from '../components/motion-primitives/border-trail';
+import { AVATARS as EMBEDDED } from '../lib/avatars';
 
 const AVATARS = [
-  { src: './sajeel-3d.webp', mood: 'Smile' },
-  { src: './sajeel-wink.webp', mood: 'Wink' },
-  { src: './sajeel-laugh.webp', mood: 'Laugh' },
-  { src: './sajeel-wow.webp', mood: 'Amazed' },
+  { src: EMBEDDED.smile, mood: 'Smile' },
+  { src: EMBEDDED.wink, mood: 'Wink' },
+  { src: EMBEDDED.laugh, mood: 'Laugh' },
+  { src: EMBEDDED.wow, mood: 'Amazed' },
 ];
 
 const STATS = [

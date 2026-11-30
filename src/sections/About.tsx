@@ -3,6 +3,7 @@ import { InView } from '../components/motion-primitives/in-view';
 import { Tilt } from '../components/motion-primitives/tilt';
 import { BorderTrail } from '../components/motion-primitives/border-trail';
 import SectionHeading from '../components/SectionHeading';
+import { AVATARS } from '../lib/avatars';
 
 const CHIPS = [
   'YouTube Thumbnails',
@@ -59,7 +60,7 @@ export default function About() {
               <BorderTrail className="bg-amber-400" size={80} />
               <div className="flex items-center gap-5">
                 <img
-                  src="./sajeel-wow.webp"
+                  src={AVATARS.wow}
                   alt="Sajeel Raza"
                   className="h-20 w-20 rounded-2xl object-cover sm:h-24 sm:w-24"
                   draggable={false}
