@@ -13,9 +13,9 @@ const CHIPS = [
 ];
 
 const FACTS = [
-  { icon: MapPin, label: 'Based in', value: 'Kotmiana, Sargodha, Pakistan' },
+  { icon: MapPin, label: 'Based in', value: 'Sargodha, Pakistan' },
   { icon: MessageCircle, label: 'WhatsApp', value: '0306 1601587' },
-  { icon: Mail, label: 'Email', value: 'razasajeel52@gmail.com' },
+  { icon: Mail, label: 'Email', value: 'sajeelmods@gmail.com' },
   { icon: Zap, label: 'Delivery', value: 'Most sites in 1 day' },
 ];
 
@@ -31,7 +31,7 @@ export default function About() {
             transition={{ duration: 0.7, delay: 0.15, ease: [0.25, 0.1, 0.25, 1] }}
           >
             <p className="mt-6 max-w-xl text-base leading-relaxed text-zinc-400 sm:text-lg">
-              I&apos;m Sajeel Raza, a self-taught designer and developer from Kotmiana, Sargodha.
+              I&apos;m Sajeel Raza, a self-taught designer and developer from Sargodha.
               For 5+ years I&apos;ve been designing YouTube thumbnails, building cinematic
               websites and shipping free tools for creators — all under my brand, Sajeel Mods.
               No ads, no shortcuts: just work that looks expensive and feels personal.

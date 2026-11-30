@@ -1,4 +1,4 @@
-import { ArrowUpRight, Droplets, Layers, ShoppingBag, Sparkles, UtensilsCrossed, Wrench, type LucideIcon } from 'lucide-react';
+import { ArrowUpRight, Sparkles, Wrench, type LucideIcon } from 'lucide-react';
 import { InView } from '../components/motion-primitives/in-view';
 import { Tilt } from '../components/motion-primitives/tilt';
 import { GlowEffect } from '../components/motion-primitives/glow-effect';
@@ -25,24 +25,6 @@ const PROJECTS: Project[] = [
     glow: ['#eab308', '#b45309'],
   },
   {
-    name: 'Kotmiana Blood Donors',
-    desc: 'Village blood-donor community — find a donor in minutes, save a life.',
-    tags: ['Community', 'Firebase'],
-    url: 'https://kotmiana-blood-donors.vercel.app',
-    icon: Droplets,
-    gradient: 'from-red-500 via-rose-600 to-red-800',
-    glow: ['#ef4444', '#991b1b'],
-  },
-  {
-    name: 'Gloria Bite',
-    desc: 'Luxury restaurant website with a quiet-luxury feel and cinematic intro.',
-    tags: ['Restaurant', 'Luxury'],
-    url: 'https://gloria-bite.vercel.app',
-    icon: UtensilsCrossed,
-    gradient: 'from-stone-400 via-stone-600 to-stone-800',
-    glow: ['#a8a29e', '#57534e'],
-  },
-  {
     name: 'Emotions Portfolio',
     desc: 'Portfolio with a Pixar-style 3D avatar that changes mood on tap.',
     tags: ['Portfolio', '3D Avatar'],
@@ -50,23 +32,6 @@ const PROJECTS: Project[] = [
     icon: Sparkles,
     gradient: 'from-rose-500 via-red-600 to-rose-800',
     glow: ['#f43f5e', '#881337'],
-  },
-  {
-    name: 'Saad Jutt SMM Panel',
-    desc: '250 services, auto-orders, dual admin and wallet system. Hidden supplier: me.',
-    tags: ['SMM', 'Automation'],
-    url: 'https://saad-jutt-smm-panel.vercel.app',
-    icon: Layers,
-    gradient: 'from-violet-500 via-purple-600 to-violet-800',
-    glow: ['#8b5cf6', '#4c1d95'],
-  },
-  {
-    name: 'Aliyan Balloons',
-    desc: 'Balloon shop with admin panel, photo uploads and orders on WhatsApp.',
-    tags: ['Shop', 'Admin Panel'],
-    icon: ShoppingBag,
-    gradient: 'from-pink-500 via-fuchsia-600 to-pink-800',
-    glow: ['#ec4899', '#831843'],
   },
 ];
 

@@ -8,7 +8,6 @@ const ITEMS = [
   'SMM Panels',
   'Custom Tools',
   'Branding',
-  'Blood Donors',
   'Restaurants',
 ];
 

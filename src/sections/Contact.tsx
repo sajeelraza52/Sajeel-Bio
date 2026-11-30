@@ -31,17 +31,17 @@ export default function Contact() {
             </Magnetic>
             <Magnetic intensity={0.5} range={120}>
               <a
-                href="mailto:razasajeel52@gmail.com"
+                href="mailto:sajeelmods@gmail.com"
                 className="inline-flex items-center gap-2 rounded-full border-2 border-white/25 px-8 py-4 font-display text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:border-amber-400 hover:text-amber-300"
               >
                 <Mail className="h-4 w-4" />
-                razasajeel52@gmail.com
+                sajeelmods@gmail.com
               </a>
             </Magnetic>
           </div>
           <p className="mt-8 flex items-center justify-center gap-2 text-sm text-zinc-500">
             <MapPin className="h-4 w-4 text-amber-400" />
-            Kotmiana, Sargodha, Pakistan
+            Sargodha, Pakistan
           </p>
         </InView>
       </div>

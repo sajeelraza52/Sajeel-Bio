@@ -43,7 +43,7 @@ All live in `src/components/motion-primitives/` (installed from motionprimitives
 2. **Marquee** — tilted gold band with an infinite service slider.
 3. **About** — bio, skill chips and a profile card with real contact details.
 4. **Services** — 6 services with real prices (thumbnails from Rs 300, portfolios Rs 1,000–2,000).
-5. **Projects** — 6 real projects with live links (Toolkit, Blood Donors, Gloria Bite, Emotions Portfolio, SMM Panel, Aliyan Balloons).
+5. **Projects** — 2 real projects with live links (Toolkit, Emotions Portfolio).
 6. **Contact** — WhatsApp + email CTAs and footer.
 
 ## Notes
